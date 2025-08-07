@@ -1,0 +1,18 @@
+public class metodo {
+    public static void main(String[] args) {
+        metodo run = new metodo();
+        run.init();
+    }
+
+    public void init() {
+        int a = 2;
+        int b = 3;
+        int responsemulti = multi(a, b);
+        System.out.println("Resultado: " + responsemulti);
+    }
+
+    public int multi(int numeroA, int numeroB) {
+        int response = numeroA * numeroB;
+        return response;
+    }
+}
